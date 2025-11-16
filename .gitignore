@@ -1,13 +1,37 @@
-laravel_app/vendor
-laravel_app/node_modules
-laravel_app/.env
-laravel_app/.env.backup
-laravel_app/.phpunit.result.cache
-laravel_app/storage/*.key
-laravel_app/storage/framework/cache/*
-laravel_app/storage/framework/sessions/*
-laravel_app/storage/framework/views/*
-laravel_app/storage/logs/*
-public_html/hot
-public_html/storage
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
 
+# Testing
+coverage/
+
+# Next.js
+.next/
+out/
+build/
+dist/
+
+# Production
+.vercel
+
+# Misc
+.DS_Store
+*.pem
+
+# Debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Local env files
+.env*.local
+.env
+
+# Vercel
+.vercel
+
+# TypeScript
+*.tsbuildinfo
+next-env.d.ts
