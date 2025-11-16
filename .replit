@@ -5,7 +5,9 @@ run = "run"
 channel = "stable-25_05"
 
 [deployment]
-run = ["sh", "-c", "run"]
+deploymentTarget = "autoscale"
+build = ["npm", "run", "build"]
+run = ["npm"]
 
 [agent]
 expertMode = true
